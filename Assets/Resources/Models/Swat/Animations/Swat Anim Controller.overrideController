@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Swat Anim Controller
+  m_Controller: {fileID: 9100000, guid: 03b14125137554e4f88b1c426b08666a, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 1ddf36c59fbdb3f4da76151ba787fab7, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 1ddf36c59fbdb3f4da76151ba787fab7, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: c880f43145c8d214daf62cd6aab827ad, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: c880f43145c8d214daf62cd6aab827ad, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 6460c5ff8c0df4046a711430e861f68f, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 6460c5ff8c0df4046a711430e861f68f, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 26fd0ede63bf8f947b0fb5f22c772089, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 26fd0ede63bf8f947b0fb5f22c772089, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 6f8b2aba0d9b21947ad3d984132d1d52, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 6f8b2aba0d9b21947ad3d984132d1d52, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: b239c292f26f4054c92ad50390fb7b65, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: b239c292f26f4054c92ad50390fb7b65, type: 3}

@@ -96,12 +96,18 @@ namespace TechRealmGamer
 
             if (Physics.Raycast(ray, out RaycastHit hit, shootRange, shootColliderLayerMask))
             {
-                if (hit.transform.gameObject.layer != LayerMask.NameToLayer("Enemy"))
+                Enemy enemy = hit.transform.GetComponentInParent<Enemy>();
+                
+                if (enemy != null)
                 {
-                    bulletHitVFX.transform.position = hit.point;
-                    bulletHitVFX.transform.forward = hit.normal;
-                    bulletHitVFX.Play();
+                    bool isHeadshot = hit.collider.CompareTag("Head");
+                    float damageMultiplier = isHeadshot ? 1000f : Random.Range(0.5f, 1.2f);
+                    enemy.TakeDamage(damageMultiplier * shootDamage);
                 }
+
+                bulletHitVFX.transform.position = hit.point;
+                bulletHitVFX.transform.forward = hit.normal;
+                bulletHitVFX.Play();
             }
 
             //muzzleFlashVFX?.Play();

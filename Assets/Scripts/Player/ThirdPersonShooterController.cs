@@ -12,6 +12,9 @@ namespace TechRealmGamer
     [RequireComponent(typeof(PlayerInput))]
     public class ThirdPersonShooterController : MonoBehaviour
     {
+        [SerializeField] public float Health = 100f;
+        [SerializeField] public float MaxHealth = 100f;
+
         [Header("References")]
         public PlayerMovementController movement;
         public PlayerCameraController cameraController;
@@ -58,6 +61,15 @@ namespace TechRealmGamer
             animationController.SetAiming(IsAiming, IsGunEquipped);
             combat.SetCrosshair(IsAiming, IsGunEquipped);
         }
+        public void OnAimStateChanged(bool _isAiming = false)
+        {
+            IsAiming = _inputs.aim || _isAiming;
+
+            movement.SetAiming(IsAiming);
+            cameraController.SetAiming(IsAiming);
+            animationController.SetAiming(IsAiming, IsGunEquipped);
+            combat.SetCrosshair(IsAiming, IsGunEquipped);
+        }
 
         public void EquipGun()
         {
@@ -79,6 +91,18 @@ namespace TechRealmGamer
             input.enabled = false;
             yield return new WaitForSeconds(duration);
             input.enabled = true;
+        }
+
+        public void TakeDamage(float damage)
+        {
+            Health -= damage;
+
+            if (Health <= 0)
+            {
+                Health = 0;
+                // Handle player death
+                Debug.Log("Player has died.");
+            }
         }
     }
 }
