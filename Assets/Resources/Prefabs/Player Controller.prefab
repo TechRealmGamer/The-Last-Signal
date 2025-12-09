@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 6119558521273372953}
   - component: {fileID: 7674758483335882623}
   - component: {fileID: 3181628300066637968}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: BARREL
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -101,7 +101,7 @@ GameObject:
   - component: {fileID: 1421762626557991033}
   - component: {fileID: 1871077505152496766}
   - component: {fileID: 1354032432185595618}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: LEVER
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -222,7 +222,7 @@ GameObject:
   - component: {fileID: 3543681710832412864}
   - component: {fileID: 778501196934243587}
   - component: {fileID: 1762994836527636816}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: BOLT_CARRIER
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -312,7 +312,7 @@ GameObject:
   - component: {fileID: 175694533884930468}
   - component: {fileID: 849186130447510538}
   - component: {fileID: 6267064873149937790}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: MUZZLE_BRAKE
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -400,9 +400,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 877772512575613308}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Player Controller
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -527,7 +527,7 @@ GameObject:
   - component: {fileID: 6257526463682552785}
   - component: {fileID: 4070576263884203142}
   - component: {fileID: 6941551369835316929}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: DUST_COVER
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -649,7 +649,7 @@ GameObject:
   - component: {fileID: 1012639917066538693}
   - component: {fileID: 6539235317680904902}
   - component: {fileID: 7463982195412228499}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Flash
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5671,7 +5671,7 @@ GameObject:
   - component: {fileID: 4130365801950257374}
   - component: {fileID: 8270238931447670615}
   - component: {fileID: 4467193250535850918}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: MAGAZINE
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5794,7 +5794,7 @@ GameObject:
   - component: {fileID: 6469422422307839526}
   - component: {fileID: 5429251621263002765}
   - component: {fileID: 1171727027222845829}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Canvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5894,7 +5894,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6127102470604194981}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: 'Rifle [Holster]'
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5940,7 +5940,7 @@ GameObject:
   - component: {fileID: 148400625004355774}
   - component: {fileID: 585345680308223508}
   - component: {fileID: 8839717395184579225}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: MUZZLE_BRAKE
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6126,7 +6126,7 @@ GameObject:
   - component: {fileID: 1958192880538618442}
   - component: {fileID: 396842290299090551}
   - component: {fileID: 2144189345735741297}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PISTOL GRIP
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6216,7 +6216,7 @@ GameObject:
   - component: {fileID: 1932750856103774329}
   - component: {fileID: 7859094720486075446}
   - component: {fileID: 4679636396294559461}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: FOLDING_STOCK_CHICK_REST
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6306,7 +6306,7 @@ GameObject:
   - component: {fileID: 1268751298559767016}
   - component: {fileID: 4518995160732898987}
   - component: {fileID: 4355874959612800101}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: BOLT_CARRIER
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6396,7 +6396,7 @@ GameObject:
   - component: {fileID: 3439590195344277895}
   - component: {fileID: 978424187659154122}
   - component: {fileID: 1284041007682161274}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: FOLDING_STOCK
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6519,7 +6519,7 @@ GameObject:
   - component: {fileID: 3232435644710866614}
   - component: {fileID: 4312674239990004083}
   - component: {fileID: 6477350976520778001}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: 'Rifle [In Hand]'
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6567,13 +6567,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00a92847aec78204987ec41e2063ef4c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Recoil
-  shootRange: 50
+  shootRange: 100
   shootDamage: 20
   fireRate: 10
   _recoilImpulsePower: 0.1
   shootColliderLayerMask:
     serializedVersion: 2
-    m_Bits: 17
+    m_Bits: 145
   leftHandIK:
     m_Rig: {fileID: 8627562171964917853}
     m_Active: 1
@@ -6810,7 +6810,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9190554045784587547}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Left Hand IK
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6841,7 +6841,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2908038096519594250}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cameras
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6876,7 +6876,7 @@ GameObject:
   - component: {fileID: 6313696536717744816}
   - component: {fileID: 3161752070702203222}
   - component: {fileID: 1386163354595853751}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: FOLDING_STOCK
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7035,7 +7035,7 @@ GameObject:
   - component: {fileID: 8471883716828456429}
   - component: {fileID: 8972593133227155262}
   - component: {fileID: 1153225085254327674}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Ammo Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7172,7 +7172,7 @@ GameObject:
   - component: {fileID: 6997950395030355476}
   - component: {fileID: 1214305313366462126}
   - component: {fileID: 4050061132048419368}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: LEVER
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7293,7 +7293,7 @@ GameObject:
   - component: {fileID: 7037105979070798541}
   - component: {fileID: 6381036495917147889}
   - component: {fileID: 2480015374409655013}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TRIGGER
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7635,8 +7635,7 @@ GameObject:
   - component: {fileID: 1419173669100233392}
   - component: {fileID: 7919678805170332565}
   - component: {fileID: 2388113187256874492}
-  - component: {fileID: 3339158811672436715}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: MainCamera
   m_TagString: MainCamera
   m_Icon: {fileID: 0}
@@ -7751,50 +7750,6 @@ MonoBehaviour:
   m_CameraActivatedEvent:
     m_PersistentCalls:
       m_Calls: []
---- !u!114 &3339158811672436715
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4522519082249202523}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
-  m_RenderShadows: 1
-  m_RequiresDepthTextureOption: 2
-  m_RequiresOpaqueTextureOption: 2
-  m_CameraType: 0
-  m_Cameras: []
-  m_RendererIndex: -1
-  m_VolumeLayerMask:
-    serializedVersion: 2
-    m_Bits: 1
-  m_VolumeTrigger: {fileID: 0}
-  m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 0
-  m_Antialiasing: 0
-  m_AntialiasingQuality: 2
-  m_StopNaN: 0
-  m_Dithering: 0
-  m_ClearDepth: 1
-  m_AllowXRRendering: 1
-  m_AllowHDROutput: 1
-  m_UseScreenCoordOverride: 0
-  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
-  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
-  m_RequiresDepthTexture: 0
-  m_RequiresColorTexture: 0
-  m_TaaSettings:
-    m_Quality: 3
-    m_FrameInfluence: 0.1
-    m_JitterScale: 1
-    m_MipBias: 0
-    m_VarianceClampScale: 0.9
-    m_ContrastAdaptiveSharpening: 0
-  m_Version: 2
 --- !u!1 &4661053762894363785
 GameObject:
   m_ObjectHideFlags: 0
@@ -7926,7 +7881,7 @@ GameObject:
   - component: {fileID: 65359802707003697}
   - component: {fileID: 6989485549093694543}
   - component: {fileID: 8502503289717199742}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: IRON_SIGHT
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8172,6 +8127,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 61e9eef24e292b544a4de5089d5542e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ThirdPersonShooterController
+  Health: 100
+  MaxHealth: 100
   movement: {fileID: 2144122568231716456}
   cameraController: {fileID: 5121276465409157469}
   combat: {fileID: 8895422916935160763}
@@ -8438,7 +8395,7 @@ GameObject:
   - component: {fileID: 8334404979572222110}
   - component: {fileID: 7623742743049613803}
   - component: {fileID: 6337150802313622956}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: IRON_SIGHT
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8624,7 +8581,7 @@ GameObject:
   - component: {fileID: 1369479454917074920}
   - component: {fileID: 6823888547026437976}
   - component: {fileID: 4158175076354752178}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TRIGGER
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8778,7 +8735,7 @@ GameObject:
   - component: {fileID: 9188505796931513362}
   - component: {fileID: 8190319393863337228}
   - component: {fileID: 7703297543292499455}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: cm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8993,7 +8950,7 @@ GameObject:
   - component: {fileID: 1483511339869836989}
   - component: {fileID: 1594092028544700034}
   - component: {fileID: 3129132564974404563}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: HAND_GUARD
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9346,7 +9303,7 @@ GameObject:
   - component: {fileID: 8147803719365186880}
   - component: {fileID: 3948631509146428942}
   - component: {fileID: 3774505203982601189}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: RECEIVER
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9721,7 +9678,7 @@ GameObject:
   - component: {fileID: 3248066736953183466}
   - component: {fileID: 9050795453611559596}
   - component: {fileID: 4432333836744554338}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Crosshair
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10074,7 +10031,7 @@ GameObject:
   - component: {fileID: 1111300652172448399}
   - component: {fileID: 2860199369235995586}
   - component: {fileID: 8109213118420758697}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PlayerFollowCamera
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10202,7 +10159,7 @@ GameObject:
   - component: {fileID: 6400893296670381946}
   - component: {fileID: 3428634505979790232}
   - component: {fileID: 2156878951654821242}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Shockwave
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15178,7 +15135,7 @@ GameObject:
   - component: {fileID: 1131637713442833623}
   - component: {fileID: 739908414212302582}
   - component: {fileID: 9186963304274072055}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: FOLDING_STOCK_CHICK_REST
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15363,7 +15320,7 @@ GameObject:
   - component: {fileID: 6063183364199723920}
   - component: {fileID: 6323518460102401349}
   - component: {fileID: 5429263801525999201}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: DUST_COVER
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15580,7 +15537,7 @@ GameObject:
   - component: {fileID: 579176402138700201}
   - component: {fileID: 3163845856882426939}
   - component: {fileID: 212793168408979172}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: RECEIVER
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15702,7 +15659,7 @@ GameObject:
   - component: {fileID: 2468725492554059071}
   - component: {fileID: 6886715301777794753}
   - component: {fileID: 7540694087831592524}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PISTOL GRIP
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -15856,7 +15813,7 @@ GameObject:
   - component: {fileID: 4472424992012484937}
   - component: {fileID: 9185007638667065855}
   - component: {fileID: 5633870655659538054}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: HAND_GUARD
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16044,7 +16001,7 @@ GameObject:
   - component: {fileID: 4696004095129293151}
   - component: {fileID: 6702612482076234795}
   - component: {fileID: 4647939207646233011}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: MAGAZINE
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16388,7 +16345,7 @@ GameObject:
   - component: {fileID: 2460358322426675757}
   - component: {fileID: 3401515253582851198}
   - component: {fileID: 7374478309517780094}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Bullet Hit VFX
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21321,7 +21278,7 @@ GameObject:
   - component: {fileID: 764589306625302999}
   - component: {fileID: 1458828340373189563}
   - component: {fileID: 1201390641129800119}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: BARREL
   m_TagString: Untagged
   m_Icon: {fileID: 0}
